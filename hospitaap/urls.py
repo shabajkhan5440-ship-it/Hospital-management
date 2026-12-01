@@ -19,7 +19,7 @@ urlpatterns = [
     ),
 
      path(
-        "Appointment", views.Appointment, name="Appointment"
+        "Appointment/", views.Appointment, name="Appointment"
     ),
 
     path(
