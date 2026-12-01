@@ -1,5 +1,4 @@
-from django.urls import path
-from . import views
+
 from django.urls import path
 from . import views
 
@@ -20,7 +19,7 @@ urlpatterns = [
     ),
 
      path(
-        "temprory/", views.temprory, name="temprory"
+        "Appointment", views.Appointment, name="Appointment"
     ),
 
     path(
@@ -33,11 +32,7 @@ urlpatterns = [
         views.profile,
         name="profile"
     ),
-    path(
-        "Appointment/",
-        views.Appointment,
-        name="Appointment"
-    ),
+
     path(
         "Doctor_list/",
         views.doctor_list,

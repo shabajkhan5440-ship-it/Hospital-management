@@ -534,25 +534,9 @@ def Labratory_doctor(request):
     return render(request,'labratory/labratory_doctor.html')
 def Labratory_addpatente(request):
     return render(request,'labratory/labratory_Addpanteint.html')
-from django.http import HttpResponse
-from pathlib import Path
-from django.conf import settings
 
 
-def temprory(request):
 
-    if request.method == "POST":
 
-        name = request.POST.get("name")
-        email = request.POST.get("email")
-        doctor = request.POST.get("doctor")
-        date = request.POST.get("date")
-
-        print(name)
-        print(email)
-        print(doctor)
-        print(date)
-
-    return render(request, "temprory.html")
 
    
