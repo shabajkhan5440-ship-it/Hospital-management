@@ -78,7 +78,7 @@ WSGI_APPLICATION = 'Hospital.wsgi.application'
 # https://docs.djangoproject.com/en/5.1/ref/settings/#databases
 
 
-DEBUG = os.environ.get('DEBUG', 'False') == 'True'
+DEBUG =True
 
 DATABASES = {
     'default': {
